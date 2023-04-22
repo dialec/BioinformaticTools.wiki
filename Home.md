@@ -1,0 +1,2 @@
+Welcome to the BioinformaticTools wiki!
+https://www.mpimp-golm.mpg.de/54630/Bioinformatik-Tools
